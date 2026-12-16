@@ -1,1 +1,3 @@
-This is my first commit
+First commit - create Hello,  world!!!
+Second commit - create README.md
+Third commit - create getting acquainted
